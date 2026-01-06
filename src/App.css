@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Adresse Sans Pro';
+  src: url('./fonts/address-sans-pro-bold.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+}
+
+
+
+@theme {
+  --font-family-merriweather: "Merriweather", serif;
+  --font-family-adresse: "Adresse Sans Pro", sans-serif;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
