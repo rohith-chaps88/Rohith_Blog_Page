@@ -1,0 +1,135 @@
+.btn-modal {
+  padding: 0.75rem 1.5rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: white;
+  color: black;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.modal,
+.overlay {
+  position: fixed;
+  inset: 0;
+}
+
+.modal {
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  background: rgb(0 0 0 / 20%);
+}
+
+.modal-content {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  width: min(600px, calc(100vw - 2rem));
+  max-height: 90dvh;
+  overflow-y: auto;
+  border: 6px solid #c0c0c0;
+  border-top-color: #fff;
+  border-left-color: #fff;
+  border-radius: 0;
+  box-shadow: 3px 3px 0 #333;
+  color: #000;
+  font-family: Arial, sans-serif;
+  background: #e5e5e5;
+}
+
+.modal-titlebar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 10px;
+  background: #211bc5;
+  color: #fff;
+  font: bold 16px monospace;
+  letter-spacing: 2px;
+}
+
+.close-modal {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  margin: 0;
+  padding: 0;
+  border: 3px outset #eee;
+  border-radius: 0;
+  background: #c0c0c0;
+  color: #000;
+  font: 28px/1 Arial, sans-serif;
+  cursor: pointer;
+}
+
+.close-modal:active {
+  border-style: inset;
+}
+
+.close-modal:focus-visible {
+  outline: 2px dotted #000;
+  outline-offset: -6px;
+}
+
+.modal-body {
+  padding: clamp(20px, 4vw, 28px);
+  background: #e5e5e5;
+}
+
+.modal-body h2 {
+  margin: 0 0 24px;
+  color: #211bc5;
+  text-align: center;
+  font: bold clamp(24px, 4vw, 30px) monospace;
+  letter-spacing: 3px;
+}
+
+.modal-body p {
+  margin: 0 0 16px;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.modal-body p:last-child {
+  margin-bottom: 0;
+}
+
+.modal-footer {
+  display: flex;
+  background: #e5e5e5;
+  border-top: 2px solid #000;
+  font-size: 14px;
+}
+
+.modal-footer span {
+  padding: 12px;
+}
+
+.modal-footer span:first-child {
+  flex-shrink: 0;
+  border-right: 2px solid #000;
+}
+
+.modal-footer span:last-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 540px) {
+  .modal-footer {
+    flex-direction: column;
+  }
+
+  .modal-footer span:first-child {
+    border-right: 0;
+    border-bottom: 2px solid #000;
+  }
+}
